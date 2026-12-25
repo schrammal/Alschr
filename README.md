@@ -1,26 +1,20 @@
-# Al Schramm — Portfolio & Résumé
+# Al Schramm, PHR
 
-Personal site for **Al Schramm, PHR** — People & Operations leader who also ships software.
+[Portfolio](https://schrammal.github.io/Alschr/) · [Résumé](https://schrammal.github.io/Alschr/Al_Schramm_Resume.pdf)
 
-**Live:** https://schrammal.github.io/Alschr/
+I lead frontline teams and build workforce technology. My work spans manager development, site launches, cross-training and recruiting systems.
 
-A decade leading high-volume logistics at Amazon, Walmart & FedEx, plus the dashboards,
-browser apps, and AI tools built on the side to replace manual reporting.
+## Selected work
 
-## What's here
-- `index.html` — the single-page site (hand-built, no frameworks or templates).
-- `Al_Schramm_Resume.pdf` — downloadable one-page résumé.
+- [Building leaders from within](https://schrammal.github.io/Alschr/#leadership)
+- [Scaling physical operations](https://schrammal.github.io/Alschr/#launches)
+- [Designing a more flexible workforce](https://schrammal.github.io/Alschr/#training)
+- [Building the system behind hiring](https://schrammal.github.io/Alschr/#recruiting)
 
-## Design notes
-- Editorial / print-inspired direction: warm paper, Fraunces serif display, terracotta accent.
-- Accessible by design: skip link, visible focus styles, working mobile navigation,
-  count-up + scroll-reveal animations that all respect `prefers-reduced-motion`.
-- Delight layer (custom cursor, warm spotlight, magnetic buttons, card tilt) is gated to
-  fine-pointer devices with motion enabled — keyboard, touch, and reduced-motion users get
-  a clean native experience.
+## Site
 
-## Contact
-- schramm.al@outlook.com
-- linkedin.com/in/alschr
+The portfolio is a static GitHub Pages site. Open index.html locally with the other site files alongside it. The illustrations use Canvas and WebGL, support reduced motion and can be paused. They illustrate workflows using synthetic visuals. Font licenses are embedded in the page.
 
-© 2026 Al Schramm
+Desktop visitors can preview the résumé, download the PDF or open it in a new tab. Touch devices link directly to the PDF. The preview image is rendered from that same PDF. Older project bookmarks point to their corresponding sections. The former demo address redirects to [How I build with AI](https://schrammal.github.io/Alschr/#build).
+
+[LinkedIn](https://www.linkedin.com/in/alschr/) · [Email](mailto:schramm.al@outlook.com)
