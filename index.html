@@ -1,15 +1,15 @@
 <!doctype html>
-<!-- Al Schramm — "Midnight Lens" sample. Lens engine adapted from Operations Studio v1.9. -->
+<!-- Al Schramm — "Midnight Lens". Lens engine adapted from Operations Studio v1.9. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Al Schramm — Operations Leader & Builder</title>
+<title>Al Schramm — People Operations &amp; Workforce Systems</title>
 <meta name="theme-color" content="#060A18">
-<meta property="og:title" content="Al Schramm — Operations Leader &amp; Builder">
-<meta property="og:description" content="People &amp; operations leader who ships software.">
-<meta name="description" content="Al Schramm, PHR — people & operations leader who ships software.">
+<meta property="og:title" content="Al Schramm — People Operations &amp; Workforce Systems">
+<meta property="og:description" content="Frontline leadership, site launches and workforce tools by Al Schramm, PHR.">
+<meta name="description" content="Al Schramm, PHR — people and operations leader building tools for recruiting, employee services and workforce planning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -121,6 +121,52 @@ a{color:inherit}
   .xp li{grid-template-columns:1fr;gap:10px}.xp li p{grid-column:auto}
 }
 @media (prefers-reduced-motion:reduce){#lens{transition:none}}
+/* Case study controls */
+:root{--graphite:#97A7C8}
+html{scroll-padding-top:78px}
+.cta{line-height:38px}
+.hero{padding-top:112px;padding-bottom:42px}
+.display{font-size:clamp(40px,min(9vw,14vh),160px)}
+.stats{justify-content:space-between;gap:24px}
+.certs{grid-template-columns:repeat(3,1fr)}
+.row{padding-top:68px;padding-bottom:68px}
+.title{line-height:1.06}
+button{cursor:pointer}
+button.ghost{border:0;background:none;padding:8px 0}
+.scenario{color:var(--signal);border-bottom:1px solid var(--signal)!important}
+.scenario:hover{color:var(--frost)}
+dialog{width:min(640px,94vw);max-height:90svh;overflow:auto;padding:clamp(20px,4vw,42px);border:1px solid #435483;border-radius:20px;background:#0a1228;color:var(--ash);font-size:16px;line-height:1.55}
+dialog::backdrop{background:#020512da}
+dialog form{float:right;margin:-8px 0 0 16px}
+dialog h2{font-size:clamp(24px,4vw,34px);line-height:1.14;letter-spacing:-.03em;color:var(--frost);clear:both;margin:24px 0 14px}
+dialog p{margin:0}
+dialog h3{font:13px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--signal);margin:0 0 9px}
+.demo{margin:24px 0;padding:20px;border-radius:14px;background:#121f40}
+#switches{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 19px}
+#switches button{background:transparent;border:1px solid #60739c;color:var(--frost);border-radius:24px;font:inherit;font-size:14px;padding:8px 14px}
+#switches button[aria-pressed=true]{background:var(--signal);color:var(--void);border-color:var(--signal)}
+#result{color:var(--frost);display:block;margin:0 0 5px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:1100px){.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.row{gap:26px}}
+@media(max-width:900px){.display{font-size:clamp(39px,12vw,94px)}.hero{padding:112px var(--margin) 40px}.hero-foot{gap:24px;margin-top:28px}.stats{margin-top:30px}.row,.row.flip{padding-top:64px;padding-bottom:18px}.band,.foot{padding-top:96px}.section-head{flex-wrap:wrap}.certs{grid-template-columns:1fr 1fr}.slot{max-width:360px}.top .right{gap:10px}.cta{padding:0 14px}.title{font-size:clamp(32px,8.8vw,54px)}}
+@media(max-width:430px){.top .wrap{gap:4px}.cta{font-size:10px;padding:0 10px}.brand{font-size:13px}.contact a{font-size:17px}.hero-links{gap:16px}.ghost{font-size:11px}.demo{padding:15px}.stats .l{display:block;margin-top:6px}.xp h3{font-size:20px}.hero .eyebrow{font-size:10px}.certs{gap:16px}.certs h4{font-size:14px}}
+@media(max-width:355px){:root{--margin:16px}.display{font-size:36px}.cta{display:none}}
+.work-index{display:flex;flex-wrap:wrap;gap:14px 28px;margin-top:22px}
+.work-index a{font:13px var(--mono);color:var(--ash);text-decoration:underline;text-decoration-color:#4C597B;text-underline-offset:5px}
+.work-index a:hover{color:var(--signal)}
+@media(min-width:901px) and (max-width:1180px){:root{--margin:7vw}.row{gap:48px}}
+@media(max-width:520px){.work-index{display:grid;grid-template-columns:1fr 1fr;gap:18px}}
+
+.display{font-size:clamp(52px,min(7.85vw,13vh),148px);line-height:1.015}
+.hero .rest-point{right:13%;top:35%}
+.hero-foot{grid-template-columns:minmax(0,620px) minmax(235px,290px);gap:35px}
+.hero-links{display:grid;grid-template-columns:auto auto;gap:17px 24px;justify-items:center;justify-content:center;align-self:center}
+.demo-button{grid-column:1/-1;display:inline-block;background:var(--signal);font-size:14px;font-weight:600;color:#071329;text-decoration:none;padding:13px 20px;border-radius:40px}
+.demo-button:hover{background:#c2f6ff}
+.mini-demo{display:inline-block;color:var(--signal);font-size:14px;margin:12px 0 0 24px;text-underline-offset:4px}
+@media(max-width:900px){.display{font-size:clamp(30px,9.25vw,81px)}.hero-foot{grid-template-columns:1fr;gap:22px}.hero-links{display:flex;justify-content:flex-start;gap:18px 24px}.hero{padding-top:98px}.hero .rest-point{top:15%;right:10%}}
+@media(max-width:600px){.hero-links{display:grid;justify-items:start;grid-template-columns:auto auto;gap:18px 25px}.demo-button{font-size:14px}.mini-demo{display:block;margin-left:0}.stats{gap:18px 12px}.stats .l{font-size:10px}.hero .lead{font-size:16px}}
+@media(max-width:360px){.demo-button{font-size:13px}.hero .lead{font-size:15px}}
 </style>
 </head>
 <body>
@@ -128,7 +174,7 @@ a{color:inherit}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top"><i aria-hidden="true"></i>Al Schramm</a>
-    <span class="tagline">Operations · People · Software</span>
+    <span class="tagline">People · Operations · Technology</span>
     <div class="right">
       <a class="cta" href="#contact">Get in touch</a>
       <button class="burger" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"></button>
@@ -139,69 +185,79 @@ a{color:inherit}
   <button class="close ghost" type="button">Close</button>
   <nav>
     <a href="#systems">Work</a>
+    <a href="handoff.html">Live demo</a>
     <a href="#experience">Experience</a>
-    <a href="#stack">Stack</a>
+    <a href="#stack">Skills</a>
     <a href="#contact">Contact</a>
   </nav>
   <p class="meta">Al Schramm, PHR · Greater Philadelphia</p>
 </div>
+<dialog id="example" aria-labelledby="question">
+  <form method="dialog"><button class="ghost" autofocus>Close ×</button></form>
+  <p class="index" id="topic"></p><h2 id="question"></h2>
+  <p id="decision"></p>
+  <section class="demo"><h3>Fictional example</h3>
+  <div id="switches"></div><div aria-live="polite"><strong id="result"></strong><p id="story"></p></div></section>
+  <h3>What I’d measure next</h3><p id="measure"></p>
+</dialog>
 <main id="main">
   <section class="hero wrap" id="top">
-    <p class="eyebrow">People &amp; operations leader · Builder</p>
-    <h1 class="display">Operator<br>by day.<br><em>Builder</em> by night.</h1>
+    <p class="eyebrow">Al Schramm, PHR · People &amp; operations</p>
+    <h1 class="display">I scale teams.<br>I build the <em>systems</em><br>behind them.</h1>
     <div class="hero-foot">
-      <p class="lead">A decade leading high-volume logistics and HR at <b>Amazon, Walmart &amp; FedEx</b>, plus the dashboards, AI tools and self-hosted systems that make the floor run smarter.</p>
+      <p class="lead">At <b>Netflix House Philadelphia</b>, I build tools for hiring, staffing and training. At <b>Walmart</b>, I served eight months as acting site manager and built a program that helped three hourly team leads become area managers.</p>
       <div class="hero-links">
+        <a class="demo-button" href="handoff.html">Try the shift handoff demo ↗</a>
         <a class="ghost" href="#systems">See the work</a>
-        <a class="ghost" href="#contact" id="featured-link">Résumé on request ↗</a>
+        <a class="ghost" href="Al_Schramm_Resume.pdf" target="_blank" rel="noopener">Résumé PDF ↗</a>
       </div>
     </div>
     <div class="stats">
-      <div><div class="n">10+</div><div class="l">Years in operations</div></div>
-      <div><div class="n">500+</div><div class="l">Associates supported</div></div>
-      <div><div class="n">8</div><div class="l">Tools shipped</div></div>
-      <div><div class="n">3</div><div class="l">Fortune 500 orgs</div></div>
+      <div><div class="n">300+</div><div class="l">Associates managed</div></div>
+      <div><div class="n">8</div><div class="l">Months as acting site manager</div></div>
+      <div><div class="n">6</div><div class="l">Site launches supported</div></div>
+      <div><div class="n">3</div><div class="l">Team leads promoted</div></div>
     </div>
     <p class="meta" id="count-line"></p>
     <span class="rest-point" data-rest-point aria-hidden="true"></span>
   </section>
   <section class="systems" id="systems" aria-label="Selected work">
-    <div class="wrap section-head"><p class="eyebrow">Selected work</p><p class="meta">Specifics generalized · Happy to demo</p></div>
+    <div class="wrap section-head"><p class="eyebrow">Selected work</p><p class="meta">Recreated examples · Fictional data</p></div>
+    <nav aria-label="Jump to a case study" class="wrap work-index"><a href="#app-hiring">01 Hiring</a><a href="#app-records">02 Records</a><a href="#app-training">03 Training</a><a href="#app-ai">04 AI</a><a href="#app-pipeline">05 Launches</a><a href="#app-development">06 Leadership</a></nav>
     <div id="rows"></div>
   </section>
   <section class="band wrap" id="experience" data-lens-size="0.55">
     <p class="eyebrow">Experience</p>
     <h2 class="heading">Where I've <b>led.</b></h2>
     <ul class="xp">
-      <li><span class="when">Jul 2026 — Present</span><div><h3>HR Specialist</h3><span class="org">Netflix House · King of Prussia</span></div><p>People operations for a first-of-its-kind experiential venue: onboarding, employee relations, and day-to-day HR for a brand-new team.</p></li>
-      <li><span class="when">Jun 2024 — Jul 2026</span><div><h3>People Operations Manager</h3><span class="org">Walmart</span></div><p>Led 50+ associates across five departments. Acting Site Manager for 8 months. Built a leadership bootcamp that promoted 3 Team Leads and cut regional fill time 50%. Zero lost-time incidents.</p></li>
-      <li><span class="when">Jan 2021 — Jun 2024</span><div><h3>HR Business Partner II</h3><span class="org">Amazon · Philadelphia Region</span></div><p>People partner for 500+ associates across final-mile. Twice selected for the ER Jump Team. GDS Amazon Excellence Award (2024).</p></li>
-      <li><span class="when">Dec 2019 — Jan 2021</span><div><h3>Operations Manager</h3><span class="org">Amazon · Fulfillment</span></div><p>Managed 300+ associates across multi-shift fulfillment and supported six delivery station launches.</p></li>
-      <li><span class="when">Earlier</span><div><h3>Operations Leadership</h3><span class="org">FedEx · Greater Philadelphia</span></div><p>Foundational team leadership in high-volume delivery operations.</p></li>
+      <li><span class="when">Jul 2026 — Present</span><div><h3>HR Specialist</h3><span class="org">Netflix House Philadelphia · King of Prussia, PA</span></div><p>I advise managers on employee relations, onboarding and workforce planning. I also build recruiting and employee service tools and write guidance for using AI to develop them.</p></li>
+      <li><span class="when">Jun 2024 — Jul 2026</span><div><h3>People Operations Manager</h3><span class="org">Walmart</span></div><p>As acting site manager for eight months, I oversaw staffing, scheduling, safety and escalations. I led 50+ associates across five departments. Three hourly team leads from my leadership program became area managers.</p></li>
+      <li><span class="when">Jan 2021 — Jun 2024</span><div><h3>HR Business Partner II</h3><span class="org">Amazon · Philadelphia Region</span></div><p>Supported 500+ last-mile associates and led regional engagement. Selected twice for the Employee Relations Jump Team and received the Global Delivery Services Amazon Excellence Award in 2024.</p></li>
+      <li><span class="when">Dec 2019 — Jan 2021</span><div><h3>Operations Manager, Fulfillment &amp; Logistics</h3><span class="org">Amazon · Philadelphia Region</span></div><p>Managed 300+ associates across multi-shift fulfillment and supported six delivery station launches.</p></li>
     </ul>
   </section>
   <section class="band wrap" id="stack" data-lens-size="0.55">
-    <p class="eyebrow">Stack &amp; credentials</p>
+    <p class="eyebrow">Skills &amp; credentials</p>
     <h2 class="heading">Tools of the <b>trade.</b></h2>
     <div class="grid2">
-      <div><h3 class="sub">Build stack</h3><ul class="chips"><li>Python</li><li>FastAPI</li><li>HTMX</li><li>JavaScript</li><li>SQLite</li><li>IndexedDB</li><li>WebRTC</li><li>PowerShell</li><li>.NET</li><li>AI agents</li><li>Self-hosted AI</li><li>Git</li></ul></div>
-      <div><h3 class="sub">Human stack</h3><ul class="chips"><li>Team development</li><li>Labor planning</li><li>Workforce analytics</li><li>Employee relations</li><li>Standard work</li><li>Safety culture</li><li>Lean / Six Sigma</li><li>Change management</li></ul></div>
+      <div><h3 class="sub">Technology</h3><ul class="chips"><li>Google Apps Script</li><li>JavaScript</li><li>Python</li><li>FastAPI</li><li>HTMX</li><li>SQLite</li><li>Google Sheets</li><li>Workday exports</li><li>AI-assisted development</li></ul></div>
+      <div><h3 class="sub">People &amp; operations</h3><ul class="chips"><li>Team development</li><li>Labor planning</li><li>Workforce analytics</li><li>Employee relations</li><li>Recruiting operations</li><li>Manager coaching</li><li>Safety culture</li><li>Lean / Six Sigma</li><li>Change management</li></ul></div>
     </div>
     <div class="certs">
       <div><b>AI</b><h4>AI Fluency</h4><p>Anthropic Academy · 2026</p></div>
-      <div><b>PHR</b><h4>Professional in HR</h4><p>HRCI · 2023</p></div>
+      <div><b>PHR</b><h4>Professional in Human Resources</h4><p>HRCI · 2023</p></div>
       <div><b>6σ</b><h4>Six Sigma Yellow Belt</h4><p>2024</p></div>
-      <div><b>ML</b><h4>Machine Learning Spec.</h4><p>Stanford · In progress</p></div>
     </div>
   </section>
 </main>
 <footer class="foot wrap" id="contact" data-lens-size="0.55">
   <p class="eyebrow">Get in touch</p>
-  <p class="foot-big">Let's build the<br><b>next thing.</b></p>
+  <p class="foot-big">Let’s talk about<br><b>your team.</b></p>
   <div class="contact">
     <a href="mailto:schramm.al@outlook.com">schramm.al@outlook.com</a>
     <a href="https://linkedin.com/in/alschr">LinkedIn ↗</a>
     <a href="https://github.com/schrammal">GitHub ↗</a>
+    <a href="Al_Schramm_Resume.pdf" target="_blank" rel="noopener">Résumé PDF ↗</a>
   </div>
   <div class="foot-line">
     <p class="meta">Designed &amp; built from scratch · © 2026 Al Schramm</p>
@@ -210,26 +266,229 @@ a{color:inherit}
 </footer>
 <script>
 const APPS = [
-  { id:'pipeline', n:'01', title:'Project Pipeline\nDashboard', type:'Ops tooling', outcome:'42 sites, one source of truth.',
-    desc:'Turns a sprawling planning spreadsheet into a fast, filterable source of truth: go-live dates, execution status, contacts. Atomic JSON snapshots with one-click rollback.',
-    tags:['Python','FastAPI','HTMX'], trust:'Live app + static build', demo:'#contact', cover:'', tint:'#5CE1FF' },
-  { id:'shipflow', n:'02', title:'Order-to-Label\nAutomation', type:'End-to-end automation', outcome:'Purchase order in, shipping label out. No retyping.',
-    desc:'Watches a procurement portal for new orders, builds the shipment, buys the label through the carrier API and prints a 4×6 label and packing slip, with review gates and a hold queue for anything unusual.',
-    tags:['Python','Carrier API','Browser automation','CUPS'], trust:'Running in production · Details generalized', demo:'#contact', cover:'', tint:'#8B7CFF' },
-  { id:'audit', n:'03', title:'Field Quality\nAudit App', type:'Browser app', outcome:'Zero installs, rolled out org-wide.',
-    desc:'Browser-only auditing: SSO identity, webcam capture, in-browser compression, and a draft email a human reviews before sending.',
-    tags:['Vanilla JS','IndexedDB','WebRTC'], trust:'Client-side only · Never auto-sends', demo:'#contact', cover:'', tint:'#5CE1FF' },
-  { id:'relay', n:'04', title:'Autonomous\nAgent Relay', type:'AI · Agents', outcome:'Two AI agents, two machines, one shared job.',
-    desc:'Lets two AI coding agents on separate machines coordinate shared work: file-drop mailbox, presence pings, and resume/handoff that survives restarts.',
-    tags:['Python','Agents','IPC'], trust:'Self-hosted AI playground', demo:'#contact', cover:'', tint:'#8B7CFF' },
-  { id:'command', n:'05', title:'AI Operations\nCommand Center', type:'Freelance · AI', outcome:'A small business, run from one screen.',
-    desc:'Turnkey ops platform for a small-business client: public site, quote intake with lead-time guardrails, PO-ready invoicing, and AI-assisted customer service.',
-    tags:['FastAPI','AI integration','Invoicing'], trust:'Delivered to client', demo:'#contact', cover:'', tint:'#5CE1FF' },
-  { id:'people', n:'06', title:'Attendance Feedback\nCompanion', type:'HR tooling', outcome:'Fair, consistent feedback in minutes.',
-    desc:'A Chromebook-friendly companion for HR: pulls attendance from Google Sheets, guides the conversation, and drafts one editable narrative ready for the HR system.',
-    tags:['Google Sheets','Apps Script','HR'], trust:'Built for the floor · No new software', demo:'#contact', cover:'', tint:'#8B7CFF' },
+  {
+    "id": "hiring",
+    "n": "01",
+    "title": "Interview\nscheduling",
+    "type": "Recruiting operations",
+    "outcome": "Did the candidate advance, or did the meeting move?",
+    "desc": "One panel can generate several calendar invites. I built a scheduling tool that groups those invites, catches conflicts and finds open times around managers’ shifts. Hiring leads can see how long each stage takes without counting a reschedule as progress.",
+    "tags": [
+      "Apps Script",
+      "Calendar API",
+      "Google Sheets"
+    ],
+    "trust": "Live tool",
+    "question": "What counts as one interview?",
+    "answer": "I treated the interview round as the unit of work. The app reads calendar events and confirmations, groups panelists into one round and keeps later attempts separate. A weekly report shows median time between stages. The tool leaves calendar changes with the scheduler.",
+    "measure": "Compare reported rounds with a manually checked sample and track how often managers have to correct the schedule.",
+    "screen": "Interview log",
+    "examples": [
+      [
+        "Panel",
+        "3 invites · 1 round",
+        "Three panelists meet one candidate at the same time. The report counts one interview."
+      ],
+      [
+        "Reschedule",
+        "New time · same round",
+        "The meeting moves from Tuesday to Thursday. The scheduler sees a new attempt while the hiring stage stays the same."
+      ],
+      [
+        "Next stage",
+        "2 rounds",
+        "A completed screening is followed by a panel interview. The report records a stage change."
+      ]
+    ],
+    "tint": "#5CE1FF",
+    "cover": ""
+  },
+  {
+    "id": "records",
+    "n": "02",
+    "title": "Roster\nreconciliation",
+    "type": "Employee services",
+    "outcome": "A mismatch needs a decision.",
+    "desc": "A daily roster and a separate benefit register could disagree. I built a tool to compare them, flag exceptions and prepare a vendor update. A person reviews the draft before anything goes out.",
+    "tags": [
+      "Data reconciliation",
+      "Apps Script",
+      "Audit logs"
+    ],
+    "trust": "Live tool",
+    "question": "Which changes are safe to prepare?",
+    "answer": "I separated finding a difference from acting on it. A clear match can move to the next step. Uncertain matches stay visible for follow-up. Reviewers can trace edits and check the proposed changes before contacting the vendor.",
+    "measure": "Track unresolved items at the end of each cycle and how often reviewers correct the draft.",
+    "screen": "Daily review",
+    "examples": [
+      [
+        "Match",
+        "No change",
+        "A fictional record is active in both lists. It stays out of the update."
+      ],
+      [
+        "New entry",
+        "Prepare request",
+        "A new roster entry has no corresponding benefit record. A reviewer checks the proposed request."
+      ],
+      [
+        "Mismatch",
+        "Hold for review",
+        "The same reference points to two different names. A reviewer resolves the discrepancy before any change."
+      ]
+    ],
+    "tint": "#B39AFF",
+    "cover": ""
+  },
+  {
+    "id": "training",
+    "n": "03",
+    "title": "Cross-training\npaths",
+    "type": "Workforce planning",
+    "outcome": "Who could cover another department?",
+    "desc": "I reviewed skill records alongside employee survey responses. The comparison showed where teams relied on a narrow pool of people. I designed a training path and built a beta tracker for matching interested staff with trainers.",
+    "tags": [
+      "Skills analysis",
+      "Survey design",
+      "On-the-job training"
+    ],
+    "trust": "Program designed · Tracker in beta",
+    "question": "When is someone ready for another assignment?",
+    "answer": "A record of interest tells a manager who wants to learn. I created separate steps for trainer pairing, supervised practice and sign-off so managers could see who still needed support. The program design is complete. Its effect on coverage still needs to be measured.",
+    "measure": "After rollout, compare time to sign-off and the share of staff qualified across departments against the baseline.",
+    "screen": "Training path",
+    "examples": [
+      [
+        "Interest",
+        "Find a trainer",
+        "A volunteer wants to learn a second role. The planner looks for an available trainer."
+      ],
+      [
+        "Practice",
+        "Supervised shift",
+        "The volunteer has started training. The planner still needs qualified coverage."
+      ],
+      [
+        "Sign-off",
+        "Update skills",
+        "A supervisor confirms readiness. The team can now record the new qualification."
+      ]
+    ],
+    "tint": "#5CE1FF",
+    "cover": ""
+  },
+  {
+    "id": "ai",
+    "n": "04",
+    "title": "AI-assisted\ntool design",
+    "type": "AI adoption",
+    "outcome": "What should a tool do when it is unsure?",
+    "desc": "I wrote a guide for building internal tools with AI. It covers missing information, privacy and human review. In my independent shift handoff demo, you can see what happens when a note needs a manager’s judgment.",
+    "tags": [
+      "Prompt design",
+      "Quality checks",
+      "Human review"
+    ],
+    "trust": "Standards and examples",
+    "question": "How do you make a safeguard testable?",
+    "answer": "I translated principles into behaviors a reviewer can check. A missing value should produce a visible exception. A draft should stop before sending. A builder can use fictional records to test both cases without exposing employee information.",
+    "measure": "Check how often a prototype passes the same review scenarios before and after applying the guide.",
+    "screen": "Review checks",
+    "examples": [
+      [
+        "Private field",
+        "Mask value",
+        "A fictional form includes a personal contact detail. The example hides the value from the shared view."
+      ],
+      [
+        "Missing field",
+        "Flag the gap",
+        "An input is incomplete. The example identifies the missing field and keeps the record visible."
+      ],
+      [
+        "Message",
+        "Save as draft",
+        "A proposed update is ready. A person checks the recipient and wording before sending."
+      ]
+    ],
+    "tint": "#B39AFF",
+    "cover": ""
+  },
+  {
+    "id": "pipeline",
+    "n": "05",
+    "title": "Launch\ndashboard",
+    "type": "Site planning",
+    "outcome": "Which sites need attention before opening?",
+    "desc": "A planning spreadsheet held milestones for 42 sites. I turned it into a dashboard where teams can filter by launch date and status, find the person responsible and restore the previous version if an update goes wrong.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "HTMX"
+    ],
+    "trust": "Working dashboard · 42 sites in scope",
+    "question": "What happens when a refresh goes wrong?",
+    "answer": "I built the dashboard around a saved version of the plan. Updates replace the whole snapshot together so readers see a consistent set of dates. A rollback restores the prior view when an import needs correction.",
+    "measure": "Track how long it takes to identify an overdue milestone and reach its owner.",
+    "screen": "Launch plan",
+    "examples": [
+      [
+        "Filter",
+        "Upcoming launches",
+        "The sample planner filters for locations opening next month."
+      ],
+      [
+        "Follow-up",
+        "Check readiness",
+        "A fictional location is missing a milestone. The planner checks the owner before changing the date."
+      ],
+      [
+        "Restore",
+        "Previous snapshot",
+        "A sample import has the wrong dates. The planner restores the prior view while the file is corrected."
+      ]
+    ],
+    "tint": "#5CE1FF",
+    "cover": ""
+  },
+  {
+    "id": "development",
+    "n": "06",
+    "title": "From team lead\nto manager",
+    "type": "Leadership development",
+    "outcome": "Three hourly leads advanced to area manager.",
+    "desc": "When I was responsible for five departments, I built a leadership program for hourly team leads. Regional time to fill open roles dropped 50%.",
+    "tags": [
+      "Manager coaching",
+      "Succession planning",
+      "Operations"
+    ],
+    "trust": "Leadership program · Career outcomes",
+    "question": "What would you ask a new manager to decide?",
+    "answer": "I spent eight months running a site during a leadership vacancy. Managers had to balance staffing, safety and escalation decisions across shifts. This fictional coaching exercise illustrates the kind of judgment I look for in a leader.",
+    "measure": "For a future cohort, track promotions alongside performance after the move and compare equivalent hiring periods.",
+    "screen": "Coaching exercise",
+    "examples": [
+      [
+        "Coverage",
+        "Assess the gap",
+        "Two shifts need the same trained person. Which responsibilities must be covered first?"
+      ],
+      [
+        "Escalation",
+        "Explain the tradeoff",
+        "Coverage is still short. What decision needs a site leader, and what can the supervisor resolve?"
+      ],
+      [
+        "Handoff",
+        "Name the owner",
+        "The next shift starts soon. What is unresolved, who owns it and when will they check back?"
+      ]
+    ],
+    "tint": "#B39AFF",
+    "cover": ""
+  }
 ];
-const FEATURED = 'pipeline';
 const LENS = {
   size: 0.3, sizeSnapped: 1.12, sizeSnappedMobile: 1.08,
   lead: 0.04, trail: 0.06, leadSnapped: 0.17, trailSnapped: 0.13, sizeLerp: 0.045,
@@ -260,18 +519,42 @@ $('#rows').innerHTML = APPS.map((a, i) => `
       <p class="sub">${esc(a.outcome)}</p>
       <p class="lead">${esc(a.desc)}</p>
       <ul class="tags">${a.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-      <a class="ghost" href="${esc(a.demo)}">Ask me for a demo ↗</a>
+      <button class="ghost scenario" data-case="${i}" aria-label="Explore example for ${esc(a.title.replace(/\n/g,' '))}">Explore example ↗</button>
+      ${a.id==='ai' ? '<a class="mini-demo" href="handoff.html">Try my shift handoff demo ↗</a>':''}
       <p class="meta">${esc(a.trust)}</p>
     </div>
     <div class="slot" aria-hidden="true"><span class="snap-point" data-snap-point></span><div class="fallback"></div></div>
   </article>`).join('');
-const feat = APPS.find(a => a.id === FEATURED) || APPS[0];
-$('#featured-link').href = feat.demo;
-$('#count-line').textContent = `${APPS.length} builds shown · Greater Philadelphia`;
+$('#count-line').textContent = `${APPS.length} case studies · Greater Philadelphia`;
+const dialog = $('#example');
+$$('.scenario').forEach(button => button.addEventListener('click', () => {
+  const a = APPS[+button.dataset.case];
+  $('#topic').textContent=a.type;
+  $('#question').textContent=a.question;
+  $('#decision').textContent=a.answer;
+  $('#measure').textContent=a.measure;
+  const switches=$('#switches');
+  switches.replaceChildren();
+  function show(i){
+    [...switches.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+    $('#result').textContent=a.examples[i][1];
+    $('#story').textContent=a.examples[i][2];
+  }
+  a.examples.forEach(([label],i)=>{
+    const b=document.createElement('button'); b.textContent=label;
+    b.onclick=()=>show(i); switches.appendChild(b);
+  });
+  show(0); dialog.showModal();dialog.scrollTop=0;
+}));
+dialog.addEventListener('click',e=>{
+  const r=dialog.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
+});
 
 /* ---------- menu ---------- */
 const menu = $('#menu'), burger = $('.burger');
 const setMenu = open => {
+  $('main').inert=open; $('header').inert=open; $('footer').inert=open;
   menu.hidden = !open; burger.setAttribute('aria-expanded', String(open));
   document.body.style.overflow = open ? 'hidden' : '';
   (open ? $('nav a', menu) : burger).focus();
@@ -299,7 +582,7 @@ function wrapWords(root) {
 }
 wrapWords($('main')); wrapWords($('footer'));
 
-/* ---------- placeholder covers (square, circle-safe composition) ---------- */
+/* ---------- recreated examples (square, circle-safe composition) ---------- */
 function drawCover(a) {
   const S = 1200, c = document.createElement('canvas'); c.width = c.height = S;
   const x = c.getContext('2d'), F = getComputedStyle(document.body).fontFamily, M = "'JetBrains Mono',monospace";
@@ -313,56 +596,16 @@ function drawCover(a) {
   const t = (s, X, Y, sz, col = fg, w = 400, fam = F, al = 'left') => { x.textAlign = al; x.fillStyle = col; x.font = `${w} ${sz}px ${fam}`; x.fillText(s, X, Y); };
   const dot = (X, Y, r, col) => { x.beginPath(); x.arc(X, Y, r, 0, 7); x.fillStyle = col; x.fill(); };
   t(a.type.toUpperCase(), 600, 215, 22, T, 400, M, 'center');
-  const id = a.id;
-  if (id === 'pipeline') {
-    R(220, 260, 760, 620);
-    t('Go-live pipeline', 260, 320, 34, fg, 700);
-    t('Q4', 940, 320, 22, mute, 400, M, 'right');
-    const rows = [['Site 104', 60, 320, T], ['Site 211', 140, 260, '#8B7CFF'], ['Site 087', 230, 300, T], ['Site 330', 330, 200, '#5CE1FF'], ['Site 412', 400, 170, '#8B7CFF'], ['Site 158', 180, 380, T]];
-    rows.forEach(([n, s0, w, col], i) => { const y = 380 + i * 72; t(n, 260, y + 26, 22, mute, 400, M); R(420 + s0 * .9, y, w * .9, 36, 18, col + 'cc', null); });
-    x.fillStyle = '#ffffff'; x.fillRect(640, 360, 3, 450); t('TODAY', 641, 352, 16, fg, 400, M, 'center');
-    t('6 live · 3 at risk', 260, 850, 22, T, 400, M);
-  } else if (id === 'shipflow') {
-    R(170, 380, 250, 300); t('PO #48213', 190, 430, 22, T, 400, M);
-    [470, 510, 550, 590].forEach((y, i) => R(190, y, 210 - i * 30, 16, 8, card2, null)); t('NEW ORDER', 190, 650, 18, mute, 400, M);
-    x.strokeStyle = T; x.lineWidth = 4; [[430, 530, 480], [720, 530, 770]].forEach(([a0, y, b0]) => { x.beginPath(); x.moveTo(a0, y); x.lineTo(b0, y); x.lineTo(b0 - 14, y - 12); x.moveTo(b0, y); x.lineTo(b0 - 14, y + 12); x.stroke(); });
-    R(490, 300, 220, 400, 10, '#F4F7FF', null);
-    x.fillStyle = '#0A1230'; t('2DAY', 510, 355, 36, '#0A1230', 700); x.fillRect(510, 375, 180, 3);
-    for (let i = 0; i < 44; i++) { const w = [3, 5, 2, 7][i % 4]; x.fillStyle = '#0A1230'; x.fillRect(512 + i * 4, 400, w > 4 ? 3 : 2, 90); }
-    [520, 550, 580, 610].forEach((y, i) => { x.fillStyle = '#9AA6C6'; x.fillRect(510, y, 170 - i * 25, 12); });
-    t('4 × 6', 600, 680, 20, '#56638A', 400, M, 'center');
-    dot(880, 530, 90, T + '33'); dot(880, 530, 62, T);
-    x.strokeStyle = '#0A1230'; x.lineWidth = 12; x.beginPath(); x.moveTo(850, 532); x.lineTo(872, 556); x.lineTo(912, 506); x.stroke();
-    t('PRINTED', 880, 660, 22, fg, 400, M, 'center');
-    t('order → label → printer', 600, 840, 26, mute, 400, M, 'center');
-  } else if (id === 'audit') {
-    R(400, 250, 400, 720, 48, card);
-    R(430, 300, 340, 250, 22, card2, null); dot(600, 425, 60, T + '44'); x.strokeStyle = T; x.lineWidth = 3; x.strokeRect(540, 380, 120, 90);
-    t('● REC', 450, 335, 18, '#FF6B8B', 400, M);
-    [[430, 570], [545, 570], [660, 570]].forEach(([X, Y], i) => R(X, Y, 110, 90, 12, i === 1 ? T + '55' : card2, null));
-    t('Bay 7 · Section C', 430, 710, 24, fg, 700); t('2 issues noted', 430, 745, 20, mute, 400, M);
-    R(430, 780, 340, 70, 35, T, null); t('Review draft email', 600, 824, 24, '#0A1230', 700, F, 'center');
-  } else if (id === 'relay') {
-    const pane = (X, name, lines, col) => { R(X, 300, 400, 560, 16, '#070D22'); dot(X + 30, 330, 8, '#FF6B8B'); dot(X + 55, 330, 8, '#FFD166'); dot(X + 80, 330, 8, '#5CF2A0'); t(name, X + 380, 337, 18, mute, 400, M, 'right');
-      lines.forEach(([s, c2], i) => t(s, X + 26, 400 + i * 46, 21, c2 || col, 400, M)); };
-    pane(170, 'agent-a', [['$ claim task #12'], ['✓ lock acquired', '#5CF2A0'], ['→ writing patch'], ['→ tests pass', '#5CF2A0'], ['$ handoff → b'], ['… waiting'], ['● online', T]], fg);
-    pane(630, 'agent-b', [['● online', T], ['← handoff #12'], ['$ review patch'], ['✓ approved', '#5CF2A0'], ['$ merge'], ['✓ done', '#5CF2A0'], ['$ ping a']], fg);
-    x.strokeStyle = T; x.lineWidth = 4; x.setLineDash([12, 10]); x.beginPath(); x.moveTo(570, 600); x.lineTo(630, 600); x.stroke(); x.setLineDash([]);
-  } else if (id === 'command') {
-    R(220, 260, 760, 640); t('New quote', 260, 320, 34, fg, 700); t('#Q-0193', 940, 320, 20, mute, 400, M, 'right');
-    [['Customer', 'Acme Lab Supply'], ['Item', 'Custom fixture × 40'], ['Needed by', 'Oct 3']].forEach(([k, v], i) => { const y = 360 + i * 105; t(k.toUpperCase(), 260, y + 20, 16, mute, 400, M); R(260, y + 32, 680, 54, 12, card2, null); t(v, 282, y + 68, 24, fg); });
-    R(260, 690, 680, 80, 14, '#FFD16622', '#FFD166'); t('⚠ Lead time is 10 days. Earliest ship: Oct 9', 285, 740, 22, '#FFD166', 400, M);
-    R(700, 800, 240, 60, 30, T, null); t('Send to review', 820, 838, 22, '#0A1230', 700, F, 'center');
-    t('AI draft ready', 260, 838, 20, T, 400, M);
-  } else if (id === 'people') {
-    R(170, 290, 400, 600); t('Attendance', 200, 345, 30, fg, 700); t('LAST 90 DAYS', 200, 380, 16, mute, 400, M);
-    for (let w = 0; w < 6; w++) for (let d = 0; d < 7; d++) { const k = (w * 7 + d) % 11; R(200 + d * 48, 410 + w * 48, 38, 38, 8, k === 3 ? '#FF6B8B' : k === 8 ? '#FFD166' : T + '66', null); }
-    t('2 tardies · 1 absence', 200, 740, 20, fg, 400, M); t('Within policy', 200, 780, 20, '#5CF2A0', 400, M);
-    R(620, 290, 410, 600, 18, '#F4F7FF', null); t('Feedback draft', 650, 345, 28, '#0A1230', 700);
-    [400, 440, 480, 520, 580, 620, 660, 720, 760].forEach((y, i) => { x.fillStyle = '#B8C2DD'; x.fillRect(650, y, [340, 320, 350, 210, 340, 300, 330, 260, 180][i], 12); });
-    R(650, 810, 200, 50, 25, '#8B7CFF', null); t('Edit & copy', 750, 843, 20, '#fff', 700, F, 'center');
-  }
-  t('Illustrative mock · sample data', 600, 990, 18, mute, 400, M, 'center');
+  R(206,285,788,604,40,'#0B1430');
+  t(a.screen,258,381,52,fg,600);
+  [0,1,2].forEach(i=>{
+    const y=424+i*136;
+    R(252,y,696,114,19, i===1 ? T+'26' : card,i===1?T:line);
+    dot(300,y+56,11,i===1?T:mute);
+    t(a.examples[i][0].toUpperCase(),338,y+39,24,i===1?T:'#B6C5EF',400,M);
+    t(a.examples[i][1],338,y+85,35,fg,600);
+  });
+  t('FICTIONAL EXAMPLE',600,968,26,'#A9B8D8',400,M,'center');
   return c;
 }
 
@@ -436,6 +679,8 @@ void main(){
 
   float fr = pow(clamp(1. + dot(rd, n), 0., 1.), uFP * 2.);      // fresnel: 0 center -> 1 edge
   behind *= 1. - .25 * fr;
+  float glint = pow(max(0.,dot(n,normalize(vec3(-.44,.62,.64)))),24.);
+  behind += (1. - uCover) * (vec3(.07,.18,.26) * pow(fr,.45) + vec3(.04,.11,.14)*glint);
   vec3 irid = .5 + .5 * cos(6.2831 * (fr * .8 + vec3(0., .33, .67)) + uTime * .3);
   vec3 rim = mix(vec3(.62,.93,1.), irid, .18) * pow(smoothstep(.45, 1., fr), 2.) * uRim;   // thin, mostly-white edge light
   gl_FragColor = vec4(1. - (1. - behind) * (1. - rim), 1.);      // screen blend
@@ -591,16 +836,19 @@ function initLens(covers) {
     if (row !== snapped) { snapped = row; onSnapChange(row); }
 
     if (snapped) target = center($('[data-snap-point]', snapped));
-    else if (mouse) target = mouse;
+    else if (mouse && !isNarrow()) target = mouse;
     else { const r = rest.getBoundingClientRect(); target = r.bottom > 0 ? center(rest) : [0, 0]; }
 
     const lead = snapped ? LENS.leadSnapped : LENS.lead, trail = snapped ? LENS.trailSnapped : LENS.trail;
     p1[0] = L(p1[0], target[0], ease(lead)); p1[1] = L(p1[1], target[1], ease(lead));
     p2[0] = L(p2[0], p1[0], ease(trail));   p2[1] = L(p2[1], p1[1], ease(trail));
 
-    let mult = snapped ? (isNarrow() ? LENS.sizeSnappedMobile : LENS.sizeSnapped) : 1;
+    let mult = snapped ? (isNarrow() ? (innerWidth < 520 ? 1.42 : LENS.sizeSnappedMobile) : (innerWidth <= 1180 ? .89 : LENS.sizeSnapped)) : .74;
     for (const s of sizeSections) { const r = s.getBoundingClientRect(); if (r.top < innerHeight / 2 && r.bottom > innerHeight / 2) mult = parseFloat(s.dataset.lensSize) || 1; }
-    if (isNarrow() && !snapped) mult = 0;   // phones: lens only appears on project rows, never over the hero text
+    if (isNarrow() && !snapped) {
+      const heroVisible = rest.getBoundingClientRect().top>80;
+      mult = innerWidth>540 && heroVisible ? .42 : 0;
+    }
     S.size = L(S.size, baseSize() * mult, ease(LENS.sizeLerp));
 
     if (needCache) cacheLayout();
@@ -634,7 +882,7 @@ function initLens(covers) {
 Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 2500))]).then(() => {
   const covers = APPS.map(drawCover);
   $$('.fallback').forEach((el, i) => { el.style.backgroundImage = `url("${APPS[i].cover || covers[i].toDataURL('image/jpeg', .85)}")`; });
-  if (!initLens(covers)) document.documentElement.classList.add('no-webgl');
+  if (reduced || !initLens(covers)) document.documentElement.classList.add('no-webgl');
 });
 })();
 </script>
